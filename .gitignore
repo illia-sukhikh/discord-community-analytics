@@ -1,0 +1,27 @@
+# Secrets: bot token, hash key, database password
+.env
+.env.*
+!.env.example
+
+# Message records stay on my computer; only summary tables in reports/ are published
+data/
+*.csv
+*.parquet
+*.dump
+*.sql.gz
+*.log
+!reports/**/*.csv
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS and editors
+.vscode/
+desktop.ini
+Thumbs.db
+
+# Files the Claude app saves into the project folder
+Claude outputs/
